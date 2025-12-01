@@ -82,4 +82,76 @@
             border: none;
             border-radius: 12px;
             cursor: pointer;
-            font-family:
+            font-family: "Galter";
+            transition: 0.2s;
+        }
+
+        button:active {
+            transform: scale(0.97);
+        }
+
+        /* TELA 2 */
+        .mensagem {
+            width: 90%;
+            max-width: 800px;
+            font-family: "Sunlight Dreams";
+            font-size: 1.7rem;
+            line-height: 1.5;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 500px) {
+            h1 { font-size: 2.6rem; }
+            .subtext { font-size: 1.4rem; }
+            button { font-size: 1.4rem; padding: 12px 26px; }
+            .mensagem { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TELA 1 -->
+    <div id="tela1" class="tela">
+        <h1>DEZEMBROU!</h1>
+        <p class="subtext">clique aqui para ver uma mensagem</p>
+        <button onclick="mostrarTela2()">AKI!</button>
+    </div>
+
+    <!-- TELA 2 -->
+    <div id="tela2" class="tela">
+        <div class="mensagem fade">
+            <p>
+                Quero que você receba estas palavras como se eu estivesse aí, falando diretamente com você.
+                Que este novo mês traga leveza, prosperidade e muitas vendas.
+                Sei da sua força, do seu talento e da capacidade que você tem de transformar desafios em resultados reais.
+            </p>
+
+            <p>
+                Vendas exige coragem, presença e resiliência, e você carrega tudo isso em você.
+                Que este mês traga reconhecimento, metas batidas e aquela sensação boa de que você está exatamente onde deveria estar.
+            </p>
+
+            <p>
+                Que você se sinta acolhido, motivado e valorizado.
+                Você faz a diferença, e eu acredito no seu potencial.
+            </p>
+
+            <p>
+                Um ótimo mês para você.
+                <br><br>
+                Com verdade,<br>
+                André Schmidt
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function mostrarTela2() {
+            document.getElementById("tela1").style.display = "none";
+            document.getElementById("tela2").style.display = "flex";
+        }
+    </script>
+
+</body>
+</html>
